@@ -57,20 +57,20 @@
     "test:unit:coverage": "vitest run --coverage"
   },
   "peerDependencies": {
-    "@playwright/test": "^1.61.1"
+    "@playwright/test": "^1.63.0"
   },
   "dependencies": {
-    "adm-zip": "^0.5.18"
+    "adm-zip": "^0.6.0"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.1.0",
-    "@playwright/test": "^1.61.1",
+    "@antfu/eslint-config": "^9.5.1",
+    "@playwright/test": "^1.63.0",
     "@types/adm-zip": "^0.5.8",
     "@types/node": "^26.1.0",
     "@vitest/coverage-v8": "4.1.9",
-    "eslint": "^10.6.0",
-    "tsdown": "^0.22.3",
-    "tsx": "^4.23.0",
+    "eslint": "^10.10.0",
+    "tsdown": "^0.23.0",
+    "tsx": "^4.23.13",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   },
